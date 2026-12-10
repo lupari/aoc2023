@@ -2,7 +2,7 @@ name := "aoc2023"
 
 version := "0.1"
 
-scalaVersion := "3.3.1"
+scalaVersion := "3.7.4"
 
 libraryDependencies += "org.scala-lang.modules" %% "scala-parser-combinators" % "2.3.0"
 

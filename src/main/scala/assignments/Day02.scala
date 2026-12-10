@@ -28,7 +28,7 @@ object Day02:
       .map(_._2 + 1)
       .sum
 
-  def power(games: Games): Int = games.map(_.reduce(_ max _).power).sum
+  def power(games: Games): Int = games.map(_.reduce(_.max(_)).power).sum
 
   val input: Games = Source.fromResource("day02.txt").getLines.map(parseGame).toSeq
 
