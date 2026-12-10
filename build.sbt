@@ -6,7 +6,7 @@ scalaVersion := "3.7.4"
 
 resolvers += "jitpack" at "https://jitpack.io"
 
-libraryDependencies += "com.github.lupari" % "aoc-lib" % "v1.0.0"
+libraryDependencies += "com.github.lupari" % "aoc-lib" % "1.0.0"
 
 libraryDependencies += "org.scala-lang.modules" %% "scala-parser-combinators" % "2.3.0"
 
